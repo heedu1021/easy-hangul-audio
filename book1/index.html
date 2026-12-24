@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Hangul for Beginners — Free Native Audio</title>
+<meta name="description" content="Free native Korean audio for Easy Hangul for Beginners: Learn to Read and Write Korean (Book 1). Hear every vowel, consonant, syllable and phrase read aloud.">
+<style>
+  :root { --navy:#162B49; --gold:#B48A3E; --cream:#FAF6EE; --ink:#1F2937; --muted:#6B7280; --line:#E3DCCB; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; line-height:1.45; }
+  header { background:var(--navy); color:var(--cream); padding:26px 20px 22px; text-align:center; border-bottom:4px solid var(--gold); }
+  header .kicker { color:var(--gold); letter-spacing:.16em; font-size:12px; font-weight:700; text-transform:uppercase; }
+  header h1 { margin:6px 0 4px; font-family: Georgia, "Times New Roman", serif; font-size:30px; letter-spacing:.01em; }
+  header p { margin:4px 0 0; font-size:14px; opacity:.9; }
+  nav { position:sticky; top:0; z-index:5; background:rgba(250,246,238,.96); border-bottom:1px solid var(--line); padding:8px 12px; text-align:center; font-size:14px; }
+  nav a { color:var(--navy); text-decoration:none; font-weight:600; padding:2px 4px; }
+  nav a:hover { color:var(--gold); }
+  main { max-width: 920px; margin: 0 auto; padding: 8px 16px 60px; }
+  section { margin-top: 30px; }
+  .sec-head { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; border-bottom:2px solid var(--gold); padding-bottom:6px; }
+  .sec-head .part { color:var(--gold); font-weight:700; font-size:13px; letter-spacing:.08em; text-transform:uppercase; }
+  .sec-head h2 { margin:0; font-family: Georgia, "Times New Roman", serif; font-size:24px; color:var(--navy); }
+  .sec-head .ko { color:var(--muted); font-size:15px; }
+  .sec-desc { font-size:14px; color:var(--muted); margin:8px 0 12px; }
+  .playall { border:1px solid var(--navy); background:var(--navy); color:#fff; border-radius:999px; padding:6px 14px; font-size:13px; font-weight:600; cursor:pointer; margin:2px 0 12px; }
+  .playall.playing { background:var(--gold); border-color:var(--gold); }
+  .group-title { font-size:14px; font-weight:700; color:var(--navy); margin:16px 0 8px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap:10px; }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  .card { display:flex; gap:10px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 12px; box-shadow:0 1px 2px rgba(22,43,73,.05); }
+  .card.active { border-color:var(--gold); box-shadow:0 0 0 2px rgba(180,138,62,.25); }
+  .play { flex:0 0 auto; width:42px; height:42px; border-radius:50%; border:none; background:var(--navy); color:#fff; cursor:pointer; font-size:15px; display:flex; align-items:center; justify-content:center; }
+  .play:hover { background:var(--gold); }
+  .card.active .play { background:var(--gold); }
+  .ko { font-size:24px; font-weight:700; color:var(--navy); line-height:1.2; }
+  .rom { color:#9B2C2C; font-weight:700; font-size:13px; }
+  .note { color:var(--muted); font-size:12.5px; margin-top:2px; word-break:keep-all; }
+  .card.wide .ko { font-size:19px; }
+  .card.wide .note { font-size:12.5px; }
+  footer { text-align:center; font-size:12px; color:var(--muted); padding:26px 16px 40px; border-top:1px solid var(--line); margin-top:30px; }
+  footer a { color:var(--navy); }
+  @media (max-width: 480px) { .grid { grid-template-columns: 1fr 1fr; gap:8px; } .grid.wide { grid-template-columns: 1fr; } .ko { font-size:21px; } .play { width:38px; height:38px; } header h1 { font-size:25px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Free Native Audio · Book 1</div>
+  <h1>Easy Hangul for Beginners</h1>
+  <p>Learn to Read and Write Korean — hear every letter, syllable and phrase read aloud</p>
+</header>
+<nav><a href="#vowels">Vowels</a> · <a href="#consonants">Consonants</a> · <a href="#syllables">Syllables</a> · <a href="#double">Double</a> · <a href="#compound">Compound</a> · <a href="#batchim">Batchim</a> · <a href="#phrases">Phrases</a></nav>
+<main>
+  <section id="vowels">
+    <div class="sec-head"><span class="part">Part 1</span><h2>Basic Vowels</h2><span class="ko">기본 모음</span></div>
+    <p class="sec-desc">Tap <strong>&#9654;</strong> to hear each vowel, then the example syllables from the page. Repeat aloud after the speaker.</p>
+    <button class="playall" type="button" data-section="vowels">&#9654; Play all — Basic Vowels</button>
+    <div class="grid">      <div class="card " data-id="v01_a">
+        <button class="play" type="button" data-src="audio/v01_a.mp3" aria-label="Play ㅏ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅏ</div>
+          <div class="rom">a</div>
+          <div class="note">아 · 가 · 나 · 사</div>
+        </div>
+      </div>      <div class="card " data-id="v02_ya">
+        <button class="play" type="button" data-src="audio/v02_ya.mp3" aria-label="Play ㅑ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅑ</div>
+          <div class="rom">ya</div>
+          <div class="note">야 · 갸 · 냐 · 샤</div>
+        </div>
+      </div>      <div class="card " data-id="v03_eo">
+        <button class="play" type="button" data-src="audio/v03_eo.mp3" aria-label="Play ㅓ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅓ</div>
+          <div class="rom">eo</div>
+          <div class="note">어 · 거 · 너 · 서</div>
+        </div>
+      </div>      <div class="card " data-id="v04_yeo">
+        <button class="play" type="button" data-src="audio/v04_yeo.mp3" aria-label="Play ㅕ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅕ</div>
+          <div class="rom">yeo</div>
+          <div class="note">여 · 겨 · 녀 · 셔</div>
+        </div>
+      </div>      <div class="card " data-id="v05_o">
+        <button class="play" type="button" data-src="audio/v05_o.mp3" aria-label="Play ㅗ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅗ</div>
+          <div class="rom">o</div>
+          <div class="note">오 · 고 · 노 · 소</div>
+        </div>
+      </div>      <div class="card " data-id="v06_yo">
+        <button class="play" type="button" data-src="audio/v06_yo.mp3" aria-label="Play ㅛ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅛ</div>
+          <div class="rom">yo</div>
+          <div class="note">요 · 교 · 뇨 · 쇼</div>
+        </div>
+      </div>      <div class="card " data-id="v07_u">
+        <button class="play" type="button" data-src="audio/v07_u.mp3" aria-label="Play ㅜ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅜ</div>
+          <div class="rom">u</div>
+          <div class="note">우 · 구 · 누 · 수</div>
+        </div>
+      </div>      <div class="card " data-id="v08_yu">
+        <button class="play" type="button" data-src="audio/v08_yu.mp3" aria-label="Play ㅠ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅠ</div>
+          <div class="rom">yu</div>
+          <div class="note">유 · 규 · 뉴 · 슈</div>
+        </div>
+      </div>      <div class="card " data-id="v09_eu">
+        <button class="play" type="button" data-src="audio/v09_eu.mp3" aria-label="Play ㅡ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅡ</div>
+          <div class="rom">eu</div>
+          <div class="note">으 · 그 · 느 · 스</div>
+        </div>
+      </div>      <div class="card " data-id="v10_i">
+        <button class="play" type="button" data-src="audio/v10_i.mp3" aria-label="Play ㅣ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅣ</div>
+          <div class="rom">i</div>
+          <div class="note">이 · 기 · 니 · 시</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="consonants">
+    <div class="sec-head"><span class="part">Part 2</span><h2>Basic Consonants</h2><span class="ko">기본 자음</span></div>
+    <p class="sec-desc">Each clip gives the consonant sound, then the four example syllables printed on the page.</p>
+    <button class="playall" type="button" data-section="consonants">&#9654; Play all — Basic Consonants</button>
+    <div class="grid">      <div class="card " data-id="c01_g">
+        <button class="play" type="button" data-src="audio/c01_g.mp3" aria-label="Play ㄱ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄱ</div>
+          <div class="rom">g / k</div>
+          <div class="note">가 · 고 · 구 · 기</div>
+        </div>
+      </div>      <div class="card " data-id="c02_n">
+        <button class="play" type="button" data-src="audio/c02_n.mp3" aria-label="Play ㄴ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄴ</div>
+          <div class="rom">n</div>
+          <div class="note">나 · 너 · 노 · 누</div>
+        </div>
+      </div>      <div class="card " data-id="c03_d">
+        <button class="play" type="button" data-src="audio/c03_d.mp3" aria-label="Play ㄷ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄷ</div>
+          <div class="rom">d / t</div>
+          <div class="note">다 · 더 · 도 · 두</div>
+        </div>
+      </div>      <div class="card " data-id="c04_r">
+        <button class="play" type="button" data-src="audio/c04_r.mp3" aria-label="Play ㄹ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄹ</div>
+          <div class="rom">r / l</div>
+          <div class="note">라 · 러 · 로 · 루</div>
+        </div>
+      </div>      <div class="card " data-id="c05_m">
+        <button class="play" type="button" data-src="audio/c05_m.mp3" aria-label="Play ㅁ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅁ</div>
+          <div class="rom">m</div>
+          <div class="note">마 · 머 · 모 · 무</div>
+        </div>
+      </div>      <div class="card " data-id="c06_b">
+        <button class="play" type="button" data-src="audio/c06_b.mp3" aria-label="Play ㅂ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅂ</div>
+          <div class="rom">b / p</div>
+          <div class="note">바 · 버 · 보 · 부</div>
+        </div>
+      </div>      <div class="card " data-id="c07_s">
+        <button class="play" type="button" data-src="audio/c07_s.mp3" aria-label="Play ㅅ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅅ</div>
+          <div class="rom">s / sh</div>
+          <div class="note">사 · 서 · 소 · 시</div>
+        </div>
+      </div>      <div class="card " data-id="c08_ng">
+        <button class="play" type="button" data-src="audio/c08_ng.mp3" aria-label="Play ㅇ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅇ</div>
+          <div class="rom">silent / ng</div>
+          <div class="note">아 · 어 · 오 · 강</div>
+        </div>
+      </div>      <div class="card " data-id="c09_j">
+        <button class="play" type="button" data-src="audio/c09_j.mp3" aria-label="Play ㅈ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅈ</div>
+          <div class="rom">j</div>
+          <div class="note">자 · 저 · 조 · 주</div>
+        </div>
+      </div>      <div class="card " data-id="c10_ch">
+        <button class="play" type="button" data-src="audio/c10_ch.mp3" aria-label="Play ㅊ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅊ</div>
+          <div class="rom">ch</div>
+          <div class="note">차 · 처 · 초 · 추</div>
+        </div>
+      </div>      <div class="card " data-id="c11_k">
+        <button class="play" type="button" data-src="audio/c11_k.mp3" aria-label="Play ㅋ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅋ</div>
+          <div class="rom">k</div>
+          <div class="note">카 · 커 · 코 · 쿠</div>
+        </div>
+      </div>      <div class="card " data-id="c12_t">
+        <button class="play" type="button" data-src="audio/c12_t.mp3" aria-label="Play ㅌ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅌ</div>
+          <div class="rom">t</div>
+          <div class="note">타 · 터 · 토 · 투</div>
+        </div>
+      </div>      <div class="card " data-id="c13_p">
+        <button class="play" type="button" data-src="audio/c13_p.mp3" aria-label="Play ㅍ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅍ</div>
+          <div class="rom">p</div>
+          <div class="note">파 · 퍼 · 포 · 푸</div>
+        </div>
+      </div>      <div class="card " data-id="c14_h">
+        <button class="play" type="button" data-src="audio/c14_h.mp3" aria-label="Play ㅎ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅎ</div>
+          <div class="rom">h</div>
+          <div class="note">하 · 허 · 호 · 후</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="syllables">
+    <div class="sec-head"><span class="part">Part 3</span><h2>Syllable Blocks</h2><span class="ko">음절 만들기</span></div>
+    <p class="sec-desc">Combine consonants and vowels into syllable blocks. Read along one row of the 14 × 10 chart at a time.</p>
+    <div class="group" id="syllables-g1">
+    <div class="group-title">14 × 10 Syllable Chart — read one consonant row at a time</div>
+    <button class="playall" type="button" data-section="syllables-g1">&#9654; Play all</button>
+    <div class="grid wide">      <div class="card wide" data-id="srow01_g">
+        <button class="play" type="button" data-src="audio/srow01_g.mp3" aria-label="Play ㄱ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄱ</div>
+          <div class="rom">g / k</div>
+          <div class="note">가 갸 거 겨 고 교 구 규 그 기</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow02_n">
+        <button class="play" type="button" data-src="audio/srow02_n.mp3" aria-label="Play ㄴ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄴ</div>
+          <div class="rom">n</div>
+          <div class="note">나 냐 너 녀 노 뇨 누 뉴 느 니</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow03_d">
+        <button class="play" type="button" data-src="audio/srow03_d.mp3" aria-label="Play ㄷ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄷ</div>
+          <div class="rom">d / t</div>
+          <div class="note">다 댜 더 뎌 도 됴 두 듀 드 디</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow04_r">
+        <button class="play" type="button" data-src="audio/srow04_r.mp3" aria-label="Play ㄹ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄹ</div>
+          <div class="rom">r / l</div>
+          <div class="note">라 랴 러 려 로 료 루 류 르 리</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow05_m">
+        <button class="play" type="button" data-src="audio/srow05_m.mp3" aria-label="Play ㅁ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅁ</div>
+          <div class="rom">m</div>
+          <div class="note">마 먀 머 며 모 묘 무 뮤 므 미</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow06_b">
+        <button class="play" type="button" data-src="audio/srow06_b.mp3" aria-label="Play ㅂ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅂ</div>
+          <div class="rom">b / p</div>
+          <div class="note">바 뱌 버 벼 보 뵤 부 뷰 브 비</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow07_s">
+        <button class="play" type="button" data-src="audio/srow07_s.mp3" aria-label="Play ㅅ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅅ</div>
+          <div class="rom">s / sh</div>
+          <div class="note">사 샤 서 셔 소 쇼 수 슈 스 시</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow08_ng">
+        <button class="play" type="button" data-src="audio/srow08_ng.mp3" aria-label="Play ㅇ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅇ</div>
+          <div class="rom">silent / ng</div>
+          <div class="note">아 야 어 여 오 요 우 유 으 이</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow09_j">
+        <button class="play" type="button" data-src="audio/srow09_j.mp3" aria-label="Play ㅈ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅈ</div>
+          <div class="rom">j</div>
+          <div class="note">자 쟈 저 져 조 죠 주 쥬 즈 지</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow10_ch">
+        <button class="play" type="button" data-src="audio/srow10_ch.mp3" aria-label="Play ㅊ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅊ</div>
+          <div class="rom">ch</div>
+          <div class="note">차 챠 처 쳐 초 쵸 추 츄 츠 치</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow11_k">
+        <button class="play" type="button" data-src="audio/srow11_k.mp3" aria-label="Play ㅋ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅋ</div>
+          <div class="rom">k</div>
+          <div class="note">카 캬 커 켜 코 쿄 쿠 큐 크 키</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow12_t">
+        <button class="play" type="button" data-src="audio/srow12_t.mp3" aria-label="Play ㅌ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅌ</div>
+          <div class="rom">t</div>
+          <div class="note">타 탸 터 텨 토 툐 투 튜 트 티</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow13_p">
+        <button class="play" type="button" data-src="audio/srow13_p.mp3" aria-label="Play ㅍ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅍ</div>
+          <div class="rom">p</div>
+          <div class="note">파 퍄 퍼 펴 포 표 푸 퓨 프 피</div>
+        </div>
+      </div>      <div class="card wide" data-id="srow14_h">
+        <button class="play" type="button" data-src="audio/srow14_h.mp3" aria-label="Play ㅎ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅎ</div>
+          <div class="rom">h</div>
+          <div class="note">하 햐 허 혀 호 효 후 휴 흐 히</div>
+        </div>
+      </div>
+    </div>
+    </div>
+    <div class="group" id="syllables-g2">
+    <div class="group-title">Syllable Practice — trace and say each syllable</div>
+    <button class="playall" type="button" data-section="syllables-g2">&#9654; Play all</button>
+    <div class="grid wide">      <div class="card wide" data-id="sp01_gn">
+        <button class="play" type="button" data-src="audio/sp01_gn.mp3" aria-label="Play ㄱ · ㄴ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄱ · ㄴ</div>
+          <div class="rom">ga · na</div>
+          <div class="note">가 나 고 노 구</div>
+        </div>
+      </div>      <div class="card wide" data-id="sp02_dr">
+        <button class="play" type="button" data-src="audio/sp02_dr.mp3" aria-label="Play ㄷ · ㄹ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄷ · ㄹ</div>
+          <div class="rom">da · ra</div>
+          <div class="note">다 라 도 로 리</div>
+        </div>
+      </div>      <div class="card wide" data-id="sp03_mb">
+        <button class="play" type="button" data-src="audio/sp03_mb.mp3" aria-label="Play ㅁ · ㅂ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅁ · ㅂ</div>
+          <div class="rom">ma · ba</div>
+          <div class="note">마 바 모 보 무</div>
+        </div>
+      </div>      <div class="card wide" data-id="sp04_so">
+        <button class="play" type="button" data-src="audio/sp04_so.mp3" aria-label="Play ㅅ · ㅇ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅅ · ㅇ</div>
+          <div class="rom">sa · a</div>
+          <div class="note">사 시 아 오 우</div>
+        </div>
+      </div>      <div class="card wide" data-id="sp05_jc">
+        <button class="play" type="button" data-src="audio/sp05_jc.mp3" aria-label="Play ㅈ · ㅊ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅈ · ㅊ</div>
+          <div class="rom">ja · cha</div>
+          <div class="note">자 주 차 초 지</div>
+        </div>
+      </div>      <div class="card wide" data-id="sp06_ktph">
+        <button class="play" type="button" data-src="audio/sp06_ktph.mp3" aria-label="Play ㅋ · ㅌ · ㅍ · ㅎ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅋ · ㅌ · ㅍ · ㅎ</div>
+          <div class="rom">ka · ta · pa · ha</div>
+          <div class="note">카 타 파 하 호</div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+  <section id="double">
+    <div class="sec-head"><span class="part">Part 4</span><h2>Double Consonants</h2><span class="ko">쌍자음</span></div>
+    <p class="sec-desc">Tense (double) consonants: firm, crisp sounds without a puff of air.</p>
+    <button class="playall" type="button" data-section="double">&#9654; Play all — Double Consonants</button>
+    <div class="grid">      <div class="card " data-id="d01_kk">
+        <button class="play" type="button" data-src="audio/d01_kk.mp3" aria-label="Play ㄲ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄲ</div>
+          <div class="rom">kk</div>
+          <div class="note">까 · 꼬 · 꾸</div>
+        </div>
+      </div>      <div class="card " data-id="d02_tt">
+        <button class="play" type="button" data-src="audio/d02_tt.mp3" aria-label="Play ㄸ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄸ</div>
+          <div class="rom">tt</div>
+          <div class="note">따 · 또 · 뚜</div>
+        </div>
+      </div>      <div class="card " data-id="d03_pp">
+        <button class="play" type="button" data-src="audio/d03_pp.mp3" aria-label="Play ㅃ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅃ</div>
+          <div class="rom">pp</div>
+          <div class="note">빠 · 뽀 · 뿌</div>
+        </div>
+      </div>      <div class="card " data-id="d04_ss">
+        <button class="play" type="button" data-src="audio/d04_ss.mp3" aria-label="Play ㅆ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅆ</div>
+          <div class="rom">ss</div>
+          <div class="note">싸 · 쏘 · 쓰</div>
+        </div>
+      </div>      <div class="card " data-id="d05_jj">
+        <button class="play" type="button" data-src="audio/d05_jj.mp3" aria-label="Play ㅉ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅉ</div>
+          <div class="rom">jj</div>
+          <div class="note">짜 · 쪼 · 쭈</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="compound">
+    <div class="sec-head"><span class="part">Part 4</span><h2>Compound Vowels</h2><span class="ko">복합 모음</span></div>
+    <p class="sec-desc">Compound vowels are built by joining two basic vowels. Listen and repeat each sound.</p>
+    <button class="playall" type="button" data-section="compound">&#9654; Play all — Compound Vowels</button>
+    <div class="grid">      <div class="card " data-id="cv01_ae">
+        <button class="play" type="button" data-src="audio/cv01_ae.mp3" aria-label="Play ㅐ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅐ</div>
+          <div class="rom">ae</div>
+          <div class="note">ㅏ + ㅣ</div>
+        </div>
+      </div>      <div class="card " data-id="cv02_e">
+        <button class="play" type="button" data-src="audio/cv02_e.mp3" aria-label="Play ㅔ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅔ</div>
+          <div class="rom">e</div>
+          <div class="note">ㅓ + ㅣ</div>
+        </div>
+      </div>      <div class="card " data-id="cv03_yae">
+        <button class="play" type="button" data-src="audio/cv03_yae.mp3" aria-label="Play ㅒ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅒ</div>
+          <div class="rom">yae</div>
+          <div class="note">ㅑ + ㅣ</div>
+        </div>
+      </div>      <div class="card " data-id="cv04_ye">
+        <button class="play" type="button" data-src="audio/cv04_ye.mp3" aria-label="Play ㅖ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅖ</div>
+          <div class="rom">ye</div>
+          <div class="note">ㅕ + ㅣ</div>
+        </div>
+      </div>      <div class="card " data-id="cv05_wa">
+        <button class="play" type="button" data-src="audio/cv05_wa.mp3" aria-label="Play ㅘ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅘ</div>
+          <div class="rom">wa</div>
+          <div class="note">ㅗ + ㅏ</div>
+        </div>
+      </div>      <div class="card " data-id="cv06_wae">
+        <button class="play" type="button" data-src="audio/cv06_wae.mp3" aria-label="Play ㅙ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅙ</div>
+          <div class="rom">wae</div>
+          <div class="note">ㅗ + ㅐ</div>
+        </div>
+      </div>      <div class="card " data-id="cv07_oe">
+        <button class="play" type="button" data-src="audio/cv07_oe.mp3" aria-label="Play ㅚ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅚ</div>
+          <div class="rom">oe</div>
+          <div class="note">ㅗ + ㅣ</div>
+        </div>
+      </div>      <div class="card " data-id="cv08_wo">
+        <button class="play" type="button" data-src="audio/cv08_wo.mp3" aria-label="Play ㅝ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅝ</div>
+          <div class="rom">wo</div>
+          <div class="note">ㅜ + ㅓ</div>
+        </div>
+      </div>      <div class="card " data-id="cv09_we">
+        <button class="play" type="button" data-src="audio/cv09_we.mp3" aria-label="Play ㅞ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅞ</div>
+          <div class="rom">we</div>
+          <div class="note">ㅜ + ㅔ</div>
+        </div>
+      </div>      <div class="card " data-id="cv10_wi">
+        <button class="play" type="button" data-src="audio/cv10_wi.mp3" aria-label="Play ㅟ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅟ</div>
+          <div class="rom">wi</div>
+          <div class="note">ㅜ + ㅣ</div>
+        </div>
+      </div>      <div class="card " data-id="cv11_ui">
+        <button class="play" type="button" data-src="audio/cv11_ui.mp3" aria-label="Play ㅢ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅢ</div>
+          <div class="rom">ui</div>
+          <div class="note">ㅡ + ㅣ</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="batchim">
+    <div class="sec-head"><span class="part">Part 5</span><h2>Batchim (Final Consonants)</h2><span class="ko">받침</span></div>
+    <p class="sec-desc">Final consonants (batchim) simplify into seven sounds. Hear the examples from each page.</p>
+    <button class="playall" type="button" data-section="batchim">&#9654; Play all — Batchim (Final Consonants)</button>
+    <div class="grid wide">      <div class="card wide" data-id="b00_intro">
+        <button class="play" type="button" data-src="audio/b00_intro.mp3" aria-label="Play 받침"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">받침</div>
+          <div class="rom">7 final sounds</div>
+          <div class="note">박 · 부엌 · 밖 / 산 · 눈 · 한국 / 곧 · 꽃 · 맛 / 물 · 달 · 서울 / 밤 · 마음 · 김치 / 집 · 밥 · 앞 / 방 · 사랑 · 안녕</div>
+        </div>
+      </div>      <div class="card wide" data-id="b01_nl">
+        <button class="play" type="button" data-src="audio/b01_nl.mp3" aria-label="Play ㄴ · ㄹ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄴ · ㄹ</div>
+          <div class="rom">n · l</div>
+          <div class="note">한 · 산 · 물 · 불</div>
+        </div>
+      </div>      <div class="card wide" data-id="b02_mb">
+        <button class="play" type="button" data-src="audio/b02_mb.mp3" aria-label="Play ㅁ · ㅂ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅁ · ㅂ</div>
+          <div class="rom">m · p</div>
+          <div class="note">밤 · 집 · 밥 · 김</div>
+        </div>
+      </div>      <div class="card wide" data-id="b03_ng">
+        <button class="play" type="button" data-src="audio/b03_ng.mp3" aria-label="Play ㅇ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㅇ</div>
+          <div class="rom">ng</div>
+          <div class="note">방 · 강 · 빵 · 공</div>
+        </div>
+      </div>      <div class="card wide" data-id="b04_gs">
+        <button class="play" type="button" data-src="audio/b04_gs.mp3" aria-label="Play ㄱ · ㅅ · ㅈ"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">ㄱ · ㅅ · ㅈ</div>
+          <div class="rom">k · t</div>
+          <div class="note">국 · 책 · 맛 · 꽃</div>
+        </div>
+      </div>      <div class="card wide" data-id="b05_words">
+        <button class="play" type="button" data-src="audio/b05_words.mp3" aria-label="Play 단어"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">단어</div>
+          <div class="rom">words</div>
+          <div class="note">한글 · 한국 · 서울 · 사랑</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="phrases">
+    <div class="sec-head"><span class="part">Part 6</span><h2>Essential Words &amp; Phrases</h2><span class="ko">필수 단어와 표현</span></div>
+    <p class="sec-desc">Essential words, numbers and travel phrases from Part 6 — listen, then say each line out loud.</p>
+    <button class="playall" type="button" data-section="phrases">&#9654; Play all — Essential Words &amp; Phrases</button>
+    <div class="grid wide">      <div class="card wide" data-id="p01_greet1">
+        <button class="play" type="button" data-src="audio/p01_greet1.mp3" aria-label="Play Greetings &amp; Politeness 1/2"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Greetings &amp; Politeness 1/2</div>
+          <div class="rom">p.49</div>
+          <div class="note">안녕하세요 · 감사합니다 · 죄송합니다 · 괜찮아요</div>
+        </div>
+      </div>      <div class="card wide" data-id="p02_greet2">
+        <button class="play" type="button" data-src="audio/p02_greet2.mp3" aria-label="Play Greetings &amp; Politeness 2/2"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Greetings &amp; Politeness 2/2</div>
+          <div class="rom">p.50</div>
+          <div class="note">네 / 아니요 · 잠시만요 · 안녕히 계세요 · 반갑습니다</div>
+        </div>
+      </div>      <div class="card wide" data-id="p03_travel1">
+        <button class="play" type="button" data-src="audio/p03_travel1.mp3" aria-label="Play Travel &amp; Shopping 1/2"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Travel &amp; Shopping 1/2</div>
+          <div class="rom">p.51</div>
+          <div class="note">얼마예요? · 이거 주세요 · 카드 돼요? · 영수증 주세요</div>
+        </div>
+      </div>      <div class="card wide" data-id="p04_travel2">
+        <button class="play" type="button" data-src="audio/p04_travel2.mp3" aria-label="Play Travel &amp; Shopping 2/2"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Travel &amp; Shopping 2/2</div>
+          <div class="rom">p.52</div>
+          <div class="note">어디예요? · 화장실 · 지하철역 · 도와주세요</div>
+        </div>
+      </div>      <div class="card wide" data-id="p05_food1">
+        <button class="play" type="button" data-src="audio/p05_food1.mp3" aria-label="Play Korean Food &amp; Cafe 1/2"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Korean Food &amp; Cafe 1/2</div>
+          <div class="rom">p.53</div>
+          <div class="note">물 주세요 · 맛있어요! · 김치 · 비빔밥</div>
+        </div>
+      </div>      <div class="card wide" data-id="p06_food2">
+        <button class="play" type="button" data-src="audio/p06_food2.mp3" aria-label="Play Korean Food &amp; Cafe 2/2"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Korean Food &amp; Cafe 2/2</div>
+          <div class="rom">p.54</div>
+          <div class="note">불고기 · 부대찌개 · 아이스 아메리카노 · 계산해 주세요</div>
+        </div>
+      </div>      <div class="card wide" data-id="p07_num1">
+        <button class="play" type="button" data-src="audio/p07_num1.mp3" aria-label="Play Native Korean Numbers 1–5"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Native Korean Numbers 1–5</div>
+          <div class="rom">p.55</div>
+          <div class="note">하나 · 둘 · 셋 · 넷</div>
+        </div>
+      </div>      <div class="card wide" data-id="p08_num2">
+        <button class="play" type="button" data-src="audio/p08_num2.mp3" aria-label="Play Native Korean Numbers 5–10"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Native Korean Numbers 5–10</div>
+          <div class="rom">p.56</div>
+          <div class="note">다섯 · 여섯 · 일곱 · 열</div>
+        </div>
+      </div>      <div class="card wide" data-id="p09_sino">
+        <button class="play" type="button" data-src="audio/p09_sino.mp3" aria-label="Play Sino-Korean Numbers 1–10"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Sino-Korean Numbers 1–10</div>
+          <div class="rom">p.57</div>
+          <div class="note">일 이 삼 · 사 오 육 · 칠 팔 구 · 십 백 천</div>
+        </div>
+      </div>      <div class="card wide" data-id="p10_days">
+        <button class="play" type="button" data-src="audio/p10_days.mp3" aria-label="Play Days of the Week"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Days of the Week</div>
+          <div class="rom">p.58</div>
+          <div class="note">월요일 / 화요일 · 수요일 / 목요일 · 금요일 / 토요일 · 일요일</div>
+        </div>
+      </div>      <div class="card wide" data-id="p11_family">
+        <button class="play" type="button" data-src="audio/p11_family.mp3" aria-label="Play Family &amp; People"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Family &amp; People</div>
+          <div class="rom">p.59</div>
+          <div class="note">엄마 / 아빠 · 친구 · 선생님 · 가족</div>
+        </div>
+      </div>      <div class="card wide" data-id="p12_feel">
+        <button class="play" type="button" data-src="audio/p12_feel.mp3" aria-label="Play Feelings &amp; Expressions"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Feelings &amp; Expressions</div>
+          <div class="rom">p.60</div>
+          <div class="note">사랑해요 · 좋아요 · 행복해요 · 고마워요</div>
+        </div>
+      </div>      <div class="card wide" data-id="p13_color">
+        <button class="play" type="button" data-src="audio/p13_color.mp3" aria-label="Play Colors in Korean"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Colors in Korean</div>
+          <div class="rom">p.61</div>
+          <div class="note">빨간색 / 파란색 · 노란색 / 초록색 · 하얀색 / 검은색 · 보라색</div>
+        </div>
+      </div>      <div class="card wide" data-id="p14_season">
+        <button class="play" type="button" data-src="audio/p14_season.mp3" aria-label="Play Seasons &amp; Weather"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Seasons &amp; Weather</div>
+          <div class="rom">p.62</div>
+          <div class="note">봄 / 여름 · 가을 / 겨울 · 오늘 날씨 · 추워요 / 더워요</div>
+        </div>
+      </div>      <div class="card wide" data-id="p15_verb">
+        <button class="play" type="button" data-src="audio/p15_verb.mp3" aria-label="Play Useful Verbs"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Useful Verbs</div>
+          <div class="rom">p.63</div>
+          <div class="note">가다 / 오다 · 먹다 / 마시다 · 보다 / 듣다 · 배우다 / 쓰다</div>
+        </div>
+      </div>      <div class="card wide" data-id="p16_culture">
+        <button class="play" type="button" data-src="audio/p16_culture.mp3" aria-label="Play Korean Culture Words"><span class="ico">&#9654;</span></button>
+        <div class="body">
+          <div class="ko">Korean Culture Words</div>
+          <div class="rom">p.64</div>
+          <div class="note">한옥 · 한복 · 태권도 · 파이팅!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  Easy Hangul for Beginners: Learn to Read and Write Korean · HEEDU KIM<br>
+  Scan the QR codes in the book to open this page. Audio plays right here in your browser.
+</footer>
+<script>
+(function () {
+  var audio = new Audio();
+  var currentBtn = null;
+  var queue = [];
+  var queueIdx = -1;
+  var playAllBtn = null;
+
+  function setIcon(btn, playing) {
+    if (!btn) return;
+    btn.querySelector('.ico').innerHTML = playing ? '&#10074;&#10074;' : '&#9654;';
+    var cardEl = btn.closest('.card');
+    if (cardEl) cardEl.classList.toggle('active', playing);
+  }
+
+  function stopAll() {
+    audio.pause();
+    if (currentBtn) setIcon(currentBtn, false);
+    currentBtn = null;
+    if (playAllBtn) { playAllBtn.classList.remove('playing'); playAllBtn.innerHTML = '&#9654; Play all'; playAllBtn = null; }
+    queue = []; queueIdx = -1;
+  }
+
+  function playSrc(src, btn) {
+    if (currentBtn && currentBtn !== btn) setIcon(currentBtn, false);
+    currentBtn = btn;
+    audio.src = src;
+    setIcon(btn, true);
+    audio.play().catch(function () { setIcon(btn, false); });
+  }
+
+  audio.addEventListener('ended', function () {
+    if (currentBtn) setIcon(currentBtn, false);
+    currentBtn = null;
+    if (queue.length && queueIdx >= 0 && queueIdx < queue.length - 1) {
+      queueIdx += 1;
+      var b = queue[queueIdx];
+      playSrc(b.getAttribute('data-src'), b);
+    } else if (queue.length) {
+      if (playAllBtn) { playAllBtn.classList.remove('playing'); playAllBtn.innerHTML = '&#9654; Play all'; }
+      queue = []; queueIdx = -1; playAllBtn = null;
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.play') : null;
+    if (btn) {
+      var wasActive = btn === currentBtn && !audio.paused;
+      var src = btn.getAttribute('data-src');
+      var wasQueue = queue.length > 0;
+      stopAll();
+      if (wasActive) return;
+      if (!wasQueue) playSrc(src, btn);
+      return;
+    }
+    var all = e.target.closest ? e.target.closest('.playall') : null;
+    if (all) {
+      var wasThis = all === playAllBtn && !audio.paused;
+      stopAll();
+      if (wasThis) return;
+      var scope = all.parentElement;
+      var btns = Array.prototype.slice.call(scope.querySelectorAll('.play'));
+      if (!btns.length) return;
+      queue = btns; queueIdx = 0; playAllBtn = all;
+      all.classList.add('playing'); all.innerHTML = '&#10074;&#10074; Stop';
+      playSrc(btns[0].getAttribute('data-src'), btns[0]);
+    }
+  });
+})();
+</script>
+</body>
+</html>
