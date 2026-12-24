@@ -82,7 +82,14 @@
       }
       var start = 0;
       var idx = list.indexOf(current);
-      if (idx !== -1 && idx < list.length - 1) start = idx + 1;
+      if (idx !== -1) {
+        if (audio.paused && audio.currentTime > 0 && !audio.ended) {
+          queue = list.slice(idx + 1);
+          playCard(current, true);
+          return;
+        }
+        if (idx < list.length - 1) start = idx + 1;
+      }
       queue = list.slice(start + 1);
       playCard(list[start], true);
     });
