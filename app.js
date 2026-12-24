@@ -1,6 +1,9 @@
 (function(){
   var audio = new Audio();
   audio.preload = 'none';
+  audio.setAttribute('aria-hidden', 'true');
+  audio.style.display = 'none';
+  document.body.appendChild(audio);
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
   var current = null;      // card element currently loaded
   var slow = false;
