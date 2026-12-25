@@ -87,7 +87,7 @@ a{color:inherit}
   margin:0;font-family:var(--serif);font-size:18px;letter-spacing:.09em;
   color:#F1E8D2;font-weight:500;
 }
-.tagline-ko{margin:6px auto 0;max-width:460px;font-size:13px;color:#C9D3E2;letter-spacing:.01em}
+.tagline-ko{margin:6px auto 0;max-width:460px;font-size:13px;color:#C9D3E2;letter-spacing:.01em;word-break:keep-all;text-wrap:balance}
 .hero-badges{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
 .hero-badges span{
   font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
@@ -111,7 +111,7 @@ main{padding:6px 0 44px}
 .sec-head .divider{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px auto 0;max-width:180px}
 .sec-head .divider span{height:1px;flex:1;background:var(--gold-line)}
 .sec-head .divider i{width:5px;height:5px;background:var(--gold);transform:rotate(45deg);display:block}
-.sec-sub{margin:8px auto 0;font-size:12.5px;color:var(--muted);max-width:420px}
+.sec-sub{margin:8px auto 0;font-size:12.5px;color:var(--muted);max-width:420px;word-break:keep-all;text-wrap:balance}
 
 /* ---------- Featured book cards ---------- */
 .book-list{display:flex;flex-direction:column;gap:22px}
@@ -148,8 +148,8 @@ main{padding:6px 0 44px}
   font-family:var(--serif);font-style:italic;font-size:18px;color:var(--gold);
   margin:4px 0 0;line-height:1.3;font-weight:500;
 }
-.subtitle-ko{font-family:var(--serif-ko);font-size:14.5px;color:var(--navy-2);font-weight:600;margin:6px 0 0;letter-spacing:.02em}
-.desc{margin:10px 0 0;font-size:13.5px;color:var(--ink);line-height:1.65}
+.subtitle-ko{font-family:var(--serif-ko);font-size:14.5px;color:var(--navy-2);font-weight:600;margin:6px 0 0;letter-spacing:.02em;word-break:keep-all}
+.desc{margin:10px 0 0;font-size:13.5px;color:var(--ink);line-height:1.65;word-break:keep-all}
 .facts{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px}
 .facts li{
   font-size:11.5px;font-weight:600;color:var(--navy);background:rgba(180,138,62,.12);
@@ -234,6 +234,14 @@ footer .copy{margin-top:16px;font-size:11px;letter-spacing:.08em;color:#7F93AC}
   .book-list{gap:26px}
   .book-row{padding:18px 20px 17px;gap:18px}
   .book-row .thumb{width:120px}
+}
+@media (max-width:440px){
+  .hero h1{font-size:40px}
+  .sec-head h2{font-size:25px}
+  .sec-head h2 .ko{font-size:17px;letter-spacing:.07em}
+  .book-feature{padding:18px 14px 16px}
+  .book-row{padding:13px 12px 13px;gap:11px}
+  .book-row .thumb{width:88px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
